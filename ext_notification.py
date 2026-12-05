@@ -44,7 +44,7 @@ class NotificationService:
                 message,
                 {"tags": "Github Action|库街区"},
             )
-            logger.debug("Sent ServerChan3 notification: {}", response)
+            logger.debug("Sent ServerChan notification: {}", response)
         except Exception as exc:  # noqa: BLE001
-            logger.warning("Failed to push ServerChan3 notification: {}", exc)
+            logger.warning("Failed to push ServerChan notification: {}", exc)
         return True

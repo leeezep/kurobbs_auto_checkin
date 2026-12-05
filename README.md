@@ -47,12 +47,16 @@ Secrets 中。
 
 将每日运行结果推送到其他APP当中。
 
-#### Server酱3
+#### Server酱（支持 Server酱 Max / Server酱³ / Turbo）
 
-1. 前往[Server酱3官网](https://sc3.ft07.com/)，微信扫码登入。
-2. SendKey-AppKey管理-添加新的AppKey。
-3. 将获得的AppKey写入Github Secrets，`Name`字段为`SERVER3_SEND_KEY`。具体可参考本文的`2. 设置 GitHub Secrets`部分。
-4. 下载[APP](https://sc3.ft07.com/client)并登入。
+支持通过 `serverchan-sdk` 自动识别以下 SendKey 前缀：
+- **Server酱 Max**（`scx-<uid>-<token>`，注意区分大小写）：详见 [Server酱 Max 文档](https://doc.max.ft07.com/)
+- **Server酱³**（`sctp<uid>t<token>`）：前往 [Server酱3官网](https://sc3.ft07.com/) 获取 AppKey，并下载 [APP](https://sc3.ft07.com/client) 登入
+- **Server酱 Turbo**（`SCT...`）
+
+配置步骤：
+1. 在对应 Server酱平台获取你的 SendKey / AppKey。
+2. 将获得的 Key 写入 GitHub Secrets，`Name` 字段为 `SERVER3_SEND_KEY`（具体可参考本文的 `2. 设置 GitHub Secrets` 部分）。
 
 ## 注意事项
 
